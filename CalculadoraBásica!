@@ -1,0 +1,21 @@
+// Meu primeiro programa em JavaScript
+console.log("🚀 Calculadora Básica!");
+console.log("======================");
+
+// Função de soma
+function somar(a, b) {
+    return a + b;
+}
+
+// Função de subtração
+function subtrair(a, b) {
+    return a - b;
+}
+
+// Testando as funções
+let numero1 = 10;
+let numero2 = 5;
+
+console.log(`📊 ${numero1} + ${numero2} = ${somar(numero1, numero2)}`);
+console.log(`📊 ${numero1} - ${numero2} = ${subtrair(numero1, numero2)}`);
+console.log("✅ Programa executado com sucesso!");
